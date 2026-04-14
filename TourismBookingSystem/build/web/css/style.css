@@ -1,0 +1,226 @@
+/* ==========================================================================
+   1. General Body and Layout Styles
+   ========================================================================== */
+body {
+    font-family: Arial, sans-serif;
+    /* --- CORRECTION 1: Changed .jpg to .png to match your file --- */
+    background-image: url('../images/background.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.7); /* More transparent white */
+    margin-top: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.form-container {
+    max-width: 500px;
+}
+
+/* ==========================================================================
+   2. Header and Footer
+   ========================================================================== */
+.site-header {
+    background: rgba(52, 58, 64, 0.9);
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+.site-title {
+    font-size: 1.5em;
+    margin: 0;
+}
+
+.site-footer {
+    background: rgba(52, 58, 64, 0.9);
+    color: #ccc;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* ==========================================================================
+   3. Navigation
+   ========================================================================== */
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.main-nav li {
+    display: inline-block;
+    margin-left: 20px;
+}
+.site-header a {
+    color: #ffffff;
+    text-decoration: none;
+}
+.main-nav a:hover {
+    color: #007bff;
+}
+
+/* ==========================================================================
+   4. Forms, Buttons, and Tables
+   ========================================================================== */
+h2 {
+    color: #0056b3;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+input[type="submit"], .button {
+    display: inline-block;
+    background: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+input[type="submit"]:hover, .button:hover {
+    background: #0056b3;
+    text-decoration: none;
+    color: #fff;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background-color: #f2f2f2;
+}
+
+/* ==========================================================================
+   5. Page-Specific Components (Hero, Cards, Stats)
+   ========================================================================== */
+/* --- Alternative Idea: A Lighter Hero Box --- */
+.hero {
+    background: rgba(255, 255, 255, 0.7); /* A light, semi-transparent background */
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 8px;
+}
+.hero h1 {
+    margin: 0 0 10px 0;
+    font-size: 3em;
+    font-weight: bold;
+    color: #0056b3; /* A strong blue color for the heading */
+}
+.hero p {
+    font-size: 1.3em;
+    color: #333; /* Dark gray for the subheading */
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #ffc107;
+    color: #212529;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease;
+}
+.cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    text-decoration: none;
+    color: #212529;
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 20px;
+}
+.package-card {
+    /* --- CORRECTION 2: Made cards semi-transparent for consistency --- */
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.package-card h3 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+.stat-box {
+    background: #f8f9fa;
+    border-left: 5px solid #007bff;
+    padding: 20px;
+    margin: 10px;
+    flex-basis: 200px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.stat-box h3 {
+    margin: 0 0 10px 0;
+    font-size: 3em;
+    color: #333;
+}
+.stat-box p {
+    margin: 0;
+    font-size: 1.1em;
+    color: #666;
+}
+
+/* This new rule targets ONLY the container inside the footer */
+.site-footer .container {
+    background: transparent;
+    box-shadow: none;
+    margin-top: 0;
+    padding: 0;
+}
